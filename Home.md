@@ -12,6 +12,6 @@ The following sections - which are very much a work in progress - may help you d
 
 We'll try and take you through the ordering process, assembly, configuration, and even a user's manual.
 
-Well, when we get the energy - I ate a lot at xmas. Plough on for more info (and poor farming puns).
+Plough on for more info (and poor farming puns).
 
 [What to buy](whattobuy)
