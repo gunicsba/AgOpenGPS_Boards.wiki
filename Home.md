@@ -16,6 +16,8 @@ Plough on for more info (and poor farming puns).
 
 # Table of contents
 
+[wiki link](wiki)
+
 ## 🚜 Starters Guide
 
 * [What to buy](starters-guide/what-to-buy/README)
