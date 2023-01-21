@@ -16,13 +16,11 @@ Plough on for more info (and poor farming puns).
 
 # Table of contents
 
-[wiki link](wiki)
-
 ## 🚜 Starters Guide
 
 * What to buy
   * [TL;DR - cut to the chase, what do I BUY???](tl-dr-cut-to-the-chase-what-do-i-buy)
-  * [Choosing and ordering a board - standard or micro?](Choosing-and-ordering-a-board---standard-or-micro)
+  * [Choosing and ordering a board - standard or micro?](choosing-and-ordering-a-board-standard-or-micro)
   * [GPS modules - standard or micro?](gps-modules-standard-or-micro)
   * [Choosing an antenna](choosing-an-antenna)
   * [Connectors](connectors)
@@ -39,14 +37,14 @@ Plough on for more info (and poor farming puns).
 
 ## 💪 Putting it all together
 
-* [Assembling the board](assembling-the-board/README)
-  * [Components you can do without](assembling-the-board/components-you-can-do-without)
-  * [Electrical testing and validation](assembling-the-board/electrical-testing-and-validation)
+* [Assembling the board](assembling-the-board)
+  * [Components you can do without](components-you-can-do-without)
+  * [Electrical testing and validation](electrical-testing-and-validation)
 * [Configuring the ZED-F9P](configuring-the-zed-f9p)
 * [Configuring the Teensy](configuring-the-teensy)
-* [Configuring your tablet](configuring-your-tablet/README)
-  * [Downloading the software](configuring-your-tablet/downloading-the-software)
-  * [Connecting tablet to board](configuring-your-tablet/connecting-tablet-to-board)
+* [Configuring your tablet](configuring-your-tablet)
+  * [Downloading the software](downloading-the-software)
+  * [Connecting tablet to board](connecting-tablet-to-board)
 
 ## 🤩 AgOpenGPS - a guide for machine-users
 
@@ -65,22 +63,22 @@ Plough on for more info (and poor farming puns).
   * [AgOpenGPS](agopengps)
     * [Is AGIO running? AgIO?](is-agio-running-agio)
   * [U-blox F9P](ubloxf9p)
-    * [Firmware and configuration fails](u-blox-f9p/firmware-and-configuration-fails)
-    * [VTG?](u-blox-f9p/vtg)
-    * [Baud rates?](u-blox-f9p/baud-rates)
-    * [U-Center?](u-blox-f9p/u-center)
-  * [Teensy 4.1](teensy-4.1/README)
-    * [Swapping GPS ports](teensy-4.1/swapping-gps-ports)
-  * [PCB](pcb/README)
-    * [PCBv2](pcb/pcbv2)
-    * [PANDA](pcb/panda/README)
-      * [$PANDA ?](pcb/panda/usdpanda)
-      * [$PAOGI ?](pcb/panda/usdpaogi)
-    * [All-in-one boards](pcb/all-in-one-boards/README)
-      * [Standard board](pcb/all-in-one-boards/standard-board)
-      * [Micro board](pcb/all-in-one-boards/micro-board)
+    * [Firmware and configuration fails](firmware-and-configuration-fails)
+    * [VTG?](vtg)
+    * [Baud rates?](baud-rates)
+    * [U-Center?](u-center)
+  * [Teensy 4.1](TeensyREADME)
+    * [Swapping GPS ports](swapping-gps-ports)
+  * [PCB](PCBREADME)
+    * [PCBv2](pcbv2)
+    * [PANDA](PANDAREADME)
+      * [$PANDA ?](sdpanda)
+      * [$PAOGI ?](sdpaogi)
+    * [All-in-one boards](all-in-one-boards/README)
+      * [Standard board](all-in-one-boards/standard-board)
+      * [Micro board](all-in-one-boards/micro-board)
 
 ## 🤬 Problems and Solutions
 
-* [Problems and Solutions](problems-and-solutions/problems-and-solutions/README)
-  * [U-Center can't update the F9P firmware](problems-and-solutions/problems-and-solutions/u-center-cant-update-the-f9p-firmware)
+* [Problems and Solutions](PROBLEMREADME)
+  * [U-Center can't update the F9P firmware](u-center-cant-update-the-f9p-firmware)
