@@ -6,7 +6,7 @@ The Cytron MD13S is the motor driver of choice. This can drive a 12V or 24V moto
 
 Cytron make a few different types of motor driver - but the MD13S is the right size for the PCB and has the right requirements, so don't go "for one that sounds similar".
 
-![](<../../.gitbook/assets/image (6).png>)
+![Cytron](https://user-images.githubusercontent.com/9885921/213874275-1b75e458-7275-41c1-a376-9065dbd8f662.png)
 
 Sample suppliers:
 
