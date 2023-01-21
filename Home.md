@@ -43,8 +43,8 @@ Plough on for more info (and poor farming puns).
 * [Configuring the ZED-F9P](configuring-the-zed-f9p)
 * [Configuring the Teensy](configuring-the-teensy)
 * [Configuring your tablet](configuring-your-tablet)
-  * [Downloading the software](downloading-the-software)
-  * [Connecting tablet to board](connecting-tablet-to-board)
+  * Downloading the software
+  * Connecting tablet to board
 
 ## 🤩 AgOpenGPS - a guide for machine-users
 
@@ -52,7 +52,7 @@ Plough on for more info (and poor farming puns).
 
 ## 🤯 Frequently Asked Questions
 
-* [Frequently Asked Questions](assemblingtheboard)
+* Frequently Asked Questions
   * [Help! I need to speak to someone!](help-i-need-to-speak-to-someone)
   * [Placeholder for FAQ categories](page-1)
   * [AGIO](agio)
@@ -80,5 +80,5 @@ Plough on for more info (and poor farming puns).
 
 ## 🤬 Problems and Solutions
 
-* [Problems and Solutions](PROBLEMREADME)
+* [Problems and Solutions](problems)
   * [U-Center can't update the F9P firmware](u-center-cant-update-the-f9p-firmware)
