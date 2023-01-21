@@ -20,7 +20,7 @@ Plough on for more info (and poor farming puns).
 
 * What to buy
   * [TL;DR - cut to the chase, what do I BUY???](tl-dr-cut-to-the-chase-what-do-i-buy)
-  * [Choosing and ordering a board - standard or micro?](choosing-and-ordering-a-board-standard-or-micro)
+  * [Choosing and ordering a board - standard or micro?](choosingaboard)
   * [GPS modules - standard or micro?](gps-modules-standard-or-micro)
   * [Choosing an antenna](choosing-an-antenna)
   * [Connectors](connectors)
