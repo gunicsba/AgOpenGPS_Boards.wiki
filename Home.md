@@ -22,7 +22,7 @@ Plough on for more info (and poor farming puns).
 
 * [What to buy](starters-guide/what-to-buy/README)
   * [TL;DR - cut to the chase, what do I BUY???](starters-guide/what-to-buy/tl-dr-cut-to-the-chase-what-do-i-buy)
-  * [Choosing and ordering a board - standard or micro?](starters-guide/what-to-buy/choosing-and-ordering-a-board-standard-or-micro)
+  * [Choosing and ordering a board - standard or micro?](gps-modules-standard-or-micro.md)
   * [GPS modules - standard or micro?](starters-guide/what-to-buy/gps-modules-standard-or-micro)
   * [Choosing an antenna](starters-guide/what-to-buy/choosing-an-antenna)
   * [Connectors](starters-guide/what-to-buy/connectors)
