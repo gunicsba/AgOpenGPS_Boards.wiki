@@ -6,7 +6,7 @@ A good place to start your hunt is here: [https://www.pjrc.com/store/teensy41.ht
 
 Make sure the one you order has the chip highlighted in red - that's ethernet.
 
-![](<../../.gitbook/assets/image (8) (1).png>)
+![image (8) (1)](https://user-images.githubusercontent.com/9885921/213874241-7e705b2b-beba-4a42-b141-fc867dfd1aea.png)
 
 Also, you'll need some long 2mm pitch headers to solder to the board for it to reach to connector on your PCB. Get the board itself with pins if you want to skip the soldering, but the soldering is pretty easy.
 
