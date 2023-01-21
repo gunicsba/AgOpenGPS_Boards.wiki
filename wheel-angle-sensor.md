@@ -12,4 +12,4 @@ You should also get a wiring harness plug for it:
 
 There's a lot of great ideas on how to mount your wheel angle sensor here:
 
-https://discourse.agopengps.com/t/wheel-angle-sensor-installation-examples-lots-of-pictures/10163"
+https://discourse.agopengps.com/t/wheel-angle-sensor-installation-examples-lots-of-pictures/10163
