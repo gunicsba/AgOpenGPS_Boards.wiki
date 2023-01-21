@@ -48,7 +48,7 @@ Plough on for more info (and poor farming puns).
 
 ## 🤩 AgOpenGPS - a guide for machine-users
 
-* [aka "the manual"](agopengps-a-guide-for-machine-users/aka-the-manual)
+* [aka "the manual"](TheManual)
 
 ## 🤯 Frequently Asked Questions
 
