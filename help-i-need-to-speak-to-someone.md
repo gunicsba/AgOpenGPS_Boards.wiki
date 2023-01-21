@@ -24,16 +24,8 @@ Remember, when asking for help, there's no such thing as "too much information".
 
 Anyway, Discourse:
 
-<<<<<<< HEAD
-{% embed url="https://discourse.agopengps.com/" %}
-
-If your phone has an awesome message tone, join the Telegram group here:
-
-{% embed url="https://t.me/agopengpsinternational" %}
-=======
-https://discourse.agopengps.com/"
+https://discourse.agopengps.com
 
 If your phone has an awesome message tone, join the Telegram group here:
 
 https://t.me/agopengpsinternational
->>>>>>> f6de1d08ce2e8e5aab099a77f79f1e222d8951d7
