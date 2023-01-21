@@ -5,4 +5,4 @@ So, if your system is compatible, you can likely steer it directly without a mot
 TODO: valve control\
 Custom valve blocks:
 
-{% embed url="https://discourse.agopengps.com/t/hydraulic-valve-assemblies-for-every-tractor-for-every-type-of-hydraulic-system/8011" %}
+https://discourse.agopengps.com/t/hydraulic-valve-assemblies-for-every-tractor-for-every-type-of-hydraulic-system/8011
