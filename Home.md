@@ -37,7 +37,7 @@ Plough on for more info (and poor farming puns).
 
 ## 💪 Putting it all together
 
-* [Assembling the board](assembling-the-board)
+* [Assembling the board](assemblingtheboard)
   * [Components you can do without](components-you-can-do-without)
   * [Electrical testing and validation](electrical-testing-and-validation)
 * [Configuring the ZED-F9P](configuring-the-zed-f9p)
