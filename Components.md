@@ -5,6 +5,8 @@
 1.- AMPSEAL Connector Automotive Header 776087-1
 ![image](https://user-images.githubusercontent.com/20115439/213944290-bf941a27-d663-4e4a-9232-4adefbea2dd5.png)
 
+![image](https://user-images.githubusercontent.com/20115439/213944603-67c0f5e9-abbe-4a85-999e-87ff09fb1392.png)
+
  
 2.- Housing for Female Terminals, Wire-to-Board, 23 Position, .157 in [4 mm] Centerline, Sealable, Black, Power & Signal, AMPSEAL 770680-1
 
