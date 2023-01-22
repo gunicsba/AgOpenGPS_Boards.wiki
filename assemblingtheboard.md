@@ -16,6 +16,7 @@ Micro
 ![image](https://user-images.githubusercontent.com/20115439/213943460-b886ff5e-c708-4b1e-b734-5e064e8353c0.png)
 
 https://www.ardusimple.com/product/simplertk2b-micro/
+
 Options :
 RF connector --------> SMA
 Form Factor----------> Through hole
