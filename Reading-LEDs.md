@@ -1,4 +1,4 @@
-#LED's
+# LED's
 
 8. Reading LED indicators
 
