@@ -22,7 +22,7 @@
 
 5.- WAS (Wheel Angle Sensor)
 
-![image](https://user-images.githubusercontent.com/20115439/213944379-8ddbab7e-052c-4f0a-abe2-968eebb58868.png)
+![image](https://user-images.githubusercontent.com/20115439/213945413-e28f1daa-a34a-4047-98fa-f3ef88152635.png)
 ![image](https://user-images.githubusercontent.com/20115439/213944384-afb3ad96-42c7-42f1-84b6-020ef64737e3.png)
 ![image](https://user-images.githubusercontent.com/20115439/213944387-99750a67-7888-4fb8-8b56-72bb6115cb4f.png)
 
