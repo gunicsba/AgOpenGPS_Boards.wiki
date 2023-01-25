@@ -32,4 +32,4 @@ As above, save. And that's about that for Duals.
 
 ### Single Antenna
 
-Same process as above, but there's only one configuration file to send, and that's [1.32 SingleAntennaRover.txt](https://github.com/farmerbriantee/AgOpenGPS_Boards/blob/master/Support/Ublox%20F9P%20Configurations/1.32%20SingleAntennaRover.txt)
+Same process as above, update the firmware first but there's only one configuration file to send, and that's [1.32 SingleAntennaRover.txt](https://github.com/farmerbriantee/AgOpenGPS_Boards/blob/master/Support/Ublox%20F9P%20Configurations/1.32%20SingleAntennaRover.txt)
