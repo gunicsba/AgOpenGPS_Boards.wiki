@@ -45,6 +45,7 @@ Plough on for more info (and poor farming puns).
 * [Configuring your tablet](configuring-your-tablet)
   * Downloading the software
   * Connecting tablet to board
+* [Networking the Board and the Tablet - aka "the Devil's spaghetti"](networking)
 
 ## 🤩 AgOpenGPS - a guide for machine-users
 
