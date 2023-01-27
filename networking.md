@@ -6,6 +6,10 @@
 
 (Needs pictures, I know this is wordy AF at the moment)
 
+Perhaps instead of all this, just have a "look, just do this will you" guide.
+
+
+
 OK, so, you have more than 1 device and you'd like them to talk to each other? Sounds like you need some sort of network, and for that you'll need IP addresses and subnets gateways and... ah right, that's already sounding complicated. Let's try this another way.
 
 We'll take your house as an example. Thanks to the walls, your house is a defined area that separates the inside and the outside world. And your house is further sub-divided into rooms. Let's say you're having a party, and there's 50 people round, and they're scattered in various rooms. Bob and Alice would like to talk to each other, in private, without straining to hear each other. So they do what anyone would do - they make sure they're in the same room where they can hear each other easily, and without having to wait their turn to talk among the noise of all the other people speaking in the rooms they aren't in.
