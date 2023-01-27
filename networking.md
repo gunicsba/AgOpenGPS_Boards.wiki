@@ -4,6 +4,8 @@
 
 ### An introduction to networking
 
+(Needs pictures, I know this is wordy AF at the moment)
+
 OK, so, you have more than 1 device and you'd like them to talk to each other? Sounds like you need some sort of network, and for that you'll need IP addresses and subnets gateways and... ah right, that's already sounding complicated. Let's try this another way.
 
 We'll take your house as an example. Thanks to the walls, your house is a defined area that separates the inside and the outside world. And your house is further sub-divided into rooms. Let's say you're having a party, and there's 50 people round, and they're scattered in various rooms. Bob and Alice would like to talk to each other, in private, without straining to hear each other. So they do what anyone would do - they make sure they're in the same room where they can hear each other easily, and without having to wait their turn to talk among the noise of all the other people speaking in the rooms they aren't in.
@@ -20,11 +22,30 @@ Bob is still Bob, and Alice is still Alice - their identities haven't changed. B
 
 At home, your laptop will be allocated a unique (within your house, not within the entire world) IP address from (most likely) your internet router. How that happens isn't very important, but what is is that uniqueness - you can't have two devices (TV, laptops, phones, xbox etc) in the same subnet with the same IP address, so your router keeps track of which device has been allocated what. Within your house, your router watches over your private network.
 
-So let's suppose you're on your laptop, at home, with your unique address - sure, you can chat to the other devices in your house easily enough, but what happens if you want to visit a website to find out about some awesome free Autosteer project you've heard about? Your laptop has no idea how to get to the website for it, but the router says "well, I don't know either really, I don't see this website within your house, it's not on one of my private networks - so I'll send your request out this way, what's known as the DEFAULT GATEWAY, and someone at your internet provider will forward the request on. They'll get a response and I'll hand it back to you".
+So let's suppose you're on your laptop, at home, with your unique address - sure, you can chat to the other devices in your house easily enough, but what happens if you want to visit a website to find out about some awesome free Autosteer project you've heard about? Your laptop has no idea how to get to the website for it, but the router says "well, I don't know either really, I don't see this website within your house, it's not on one of my private networks - so I'll send your request out this way, what's known as the DEFAULT GATEWAY, and someone at your internet provider will forward the request on. They'll get a response and I'll hand it back to you". If you take the laptop to a coffee shop, the router there will likely hand you a completely different (or possibly even exactly the same - it allocates from a known private range) and when you visit the AgOpenGPS page, it'll go "well, it's not in the coffee shop, out the default gateway we go!".
 
+Woah.. how can the addresses be the same? You said they had to be unique? And that's right, they do - for simplicity, out on the internet, let's just say that everyone out there is on a unique IP address. But your house, and the coffee shop, have your own private networks, or subnets, that they manage.
 
+So what does a typical private subnet look like? Well, most likely, your home router manages what's known as a Class C network. What that is isn't really important here, but it's probably that it looks something like this:
 
+192.168.1.0/24 - or it might look like this 192.168.1.0/255.255.255.0
 
+Yikes..., so what does that mean? In that example, we have a network of 192.168.1 and it's 24 bits in length. Computer jargon time: you may know that there are 8 bits in a byte, and a byte goes from 0-255, so the 192 is the first byte, the 168 is the second, the 1 the third and the 0 the fourth.
+
+In our first example, 192.168.1.0/24, the "/24" means the network length and that 24 means "24 bits", 24 bits divided by 8 being 3, so that means our network in this example is 192.168.1 (notice, we've dropped the last zero at the moment). The fourth byte can be used to individually name - or address - the computers within that network, so you might have:
+
+192.168.1.1 (your router, and this is the device allocating unique IPs to everyone)
+192.168.1.2 MYPC
+192.168.1.3 MYLAPTOP
+192.168.1.5 XBOX
+
+Something to note there - they all have the 192.168.1 start (our 24-bits in length) that marks the network, and then their unique address is the last bit - the .2, .3 and .5.
+
+Hang on.. how did we get from 3 to 5? Well it's fine to have gaps in the address that are in use - the devices just have to be unique. Perhaps there was a device earlier that took - or leased- the .4 address, then the kids turned the xbox on, and it needed a unique address, so it was given .5. Then, the .4 device was turned off, and eventually that lease was returned for re-use.
+
+Enough for tonight!
+
+Some topics to cover:
 Why broadcast information, how far can a broadcast go?
 
 * what all those network interfaces are for, and why you don't care about most of them
