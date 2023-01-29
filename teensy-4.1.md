@@ -18,3 +18,5 @@ Potential suppliers:
 
 
 TODO: how to upload the required sketches
+
+If you get a message about Serial7 being undefined or somesuch, you need to ensure Teensy4.1 is the selected model in the Arduino IDE.
