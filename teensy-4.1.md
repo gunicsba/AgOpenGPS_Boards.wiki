@@ -15,6 +15,10 @@ Potential suppliers:
 * [https://www.hobbytronics.co.uk/teensy-v41](https://www.hobbytronics.co.uk/teensy-v41)
 * [https://www.sparkfun.com/products/16771](https://www.sparkfun.com/products/16771)
 
+# Uploading the code
+
+First, [retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
+
 
 
 TODO: how to upload the required sketches
