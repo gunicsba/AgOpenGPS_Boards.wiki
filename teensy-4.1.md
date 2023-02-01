@@ -56,7 +56,9 @@ And when it's done, you'll see something like this:
 
 ![image](https://user-images.githubusercontent.com/9885921/216174232-7b4cea0f-6e5c-40c9-8dee-37fe82cb488f.png)
 
-You can plug your Teensy in now, and now would be a great time to make sure the drivers are OK. Right-click on your Start menu (or long-press the start menu if you're on a touch-screen), and pick Device Manager.
+You can plug your Teensy in now over USB - and make sure it is removed from the Panda or All-in-one-boards!!
+
+Now would be a great time to make sure the drivers are OK. Right-click on your Start menu (or long-press the start menu if you're on a touch-screen), and pick Device Manager.
 
 ![image](https://user-images.githubusercontent.com/9885921/216175022-4eac666d-10ef-4a66-9379-b755cda0673b.png)
 
