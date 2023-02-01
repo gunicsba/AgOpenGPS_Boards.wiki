@@ -17,7 +17,7 @@ Potential suppliers:
 
 # Uploading the code
 
-Before you go any further, don't plug the Teensy in just yet!
+### Before you go any further, don't plug the Teensy in just yet!
 
 Then, [retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
 
