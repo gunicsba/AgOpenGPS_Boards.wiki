@@ -31,7 +31,9 @@ Your downloads folder will likely look something like this:
 
 ![image](https://user-images.githubusercontent.com/9885921/216174697-5c04ad06-48ba-43cd-885e-e700ce1d32c8.png)
 
-Download them first and install the Arduino IDE. Accept all the default during the installation. If you get asked to install device software or other drivers, agree:
+And while you're at it, right-click on the ZIP file with the code from Github, and do Extract All. Accept the default locations.
+
+Grab the Arduino IDE from the link above and install it. Accept all the default during the installation. If you get asked to install device software or other drivers, agree:
 
 ![image](https://user-images.githubusercontent.com/9885921/216173636-5272cfb9-e1f5-4959-b0aa-bee617273416.png)
 ![image](https://user-images.githubusercontent.com/9885921/216173682-8651977f-3d7d-46f1-a0d9-1c54fc15d727.png)
@@ -54,5 +56,20 @@ And when it's done, you'll see something like this:
 
 ![image](https://user-images.githubusercontent.com/9885921/216174232-7b4cea0f-6e5c-40c9-8dee-37fe82cb488f.png)
 
-You can plug your Teensy in now.
+You can plug your Teensy in now, and now would be a great time to make sure the drivers are OK. Right-click on your Start menu (or long-press the start menu if you're on a touch-screen), and pick Device Manager.
+
+![image](https://user-images.githubusercontent.com/9885921/216175022-4eac666d-10ef-4a66-9379-b755cda0673b.png)
+
+Find the Ports (COM & LPT) section, and open it. Your Teensy should be there, without any red crosses or exclamation marks beside it. Note that your port number, in this case COM3, will likely be different. Remember that number, it's important. Also, to aid in identification, make sure you don't have any other devices plugged in that might be assigning COM ports (eg, your ZED-F9P modules):
+
+![image](https://user-images.githubusercontent.com/9885921/216175257-76ce2502-3ca5-4616-b5be-52aadaa44ccb.png)
+
+Then, you're going to load the software to your Teensy. Start the Arduino IDE. If you see any messages like this, select "Allow Access":
+
+![image](https://user-images.githubusercontent.com/9885921/216175469-a7ef9eda-8273-444e-bd3e-423f787d13a2.png)
+
+It'll come up with an empty "sketch", but we don't care about that. File, Open:
+
+
+
 If you get a message about Serial7 being undefined or somesuch, you need to ensure Teensy4.1 is the selected model in the Arduino IDE.
