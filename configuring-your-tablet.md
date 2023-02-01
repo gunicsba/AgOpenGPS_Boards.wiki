@@ -1,8 +1,3 @@
 # Configuring your tablet
 
-Download the software
-
-check your network settings
-
-pair your phone for wifi etc
-
+The guide for the AgOpenGPS side of things is here: https://github.com/farmerbriantee/AgOpenGPS/wiki/02.-Install-AgOpenGPS-and-AgIO
