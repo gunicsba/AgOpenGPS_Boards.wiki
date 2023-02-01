@@ -21,6 +21,8 @@ Potential suppliers:
 
 Then, [retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
 
+### NOTE: it may be version 5.5, 5.7, 5.1 whatever in the support folder. Go with the latest that's there!
+
 You will need:
 * [Arduino IDE 1.8.x](https://www.arduino.cc/en/software) (legacy version). Version 2 has some issues occasionally, so don't use that
 * [TeensyDuino](https://www.pjrc.com/teensy/td_157/TeensyduinoInstall.exe)
