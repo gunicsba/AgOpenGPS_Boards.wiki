@@ -116,6 +116,8 @@ It's likely saying something like this:
 
 And congratulations - your Teensy is now running the AgIO code! You can put it back in either the Panda board, or your all-in-one board now!
 
+(Sorry tho, that's possibly your software developing days over)
+
 ## Problems
 
 I got weird red message in text! Help!
