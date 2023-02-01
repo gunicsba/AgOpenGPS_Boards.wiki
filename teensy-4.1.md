@@ -19,6 +19,12 @@ Potential suppliers:
 
 First, [retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
 
+You will need:
+* [Arduino IDE 1.8.x](https://www.arduino.cc/en/software) (legacy version). Version 2 has some issues occasionally, so don't use that
+* [TeensyDuino](https://www.pjrc.com/teensy/td_157/TeensyduinoInstall.exe)
+
+Download them first and install the Arduino IDE. Then, and only then, install TeensyDuino.
+
 
 
 TODO: how to upload the required sketches
