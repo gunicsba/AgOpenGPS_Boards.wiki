@@ -8,4 +8,6 @@ Housing for Female Terminals, Wire-to-Board, 23 Position, .157 in \[4 mm] Center
 
 ![image (14)](https://user-images.githubusercontent.com/9885921/213875251-97739519-2ea2-4061-9985-b4b8ec52aa3d.png)
 
+The note below about pin 2 being for "factory installed WAS" isn't quite right - it's your input for any kind of WAS, factory or not.
+
 ![image (4)](https://user-images.githubusercontent.com/9885921/213875262-8bf1496a-17c1-470a-bee6-d9e02a04377e.png)
