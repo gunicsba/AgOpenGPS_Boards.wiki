@@ -12,4 +12,4 @@ These are absolutely tiny and you'll be soldering them on here most likely:
 
 ![image](https://user-images.githubusercontent.com/9885921/221998161-455dac92-cecc-432e-b754-040b973bc415.png)
 
-CommonRail has an [excellent resource](https://github.com/MechanicTony/AOG_CAN_Teensy4.1) including the code you need here on how to learn about CANBUS, and control your machine with it.
+CommonRail has an excellent resource including the code you need [here](https://github.com/MechanicTony/AOG_CAN_Teensy4.1) on how to learn about CANBUS, and control your machine with it.
