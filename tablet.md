@@ -6,7 +6,7 @@ Look for one with at least 8gb memory, preferably an SSD hard drive and if you c
 
 Make sure it has wifi for tethering to your phone, or USB for a hard-tether if not (preferably not of course).
 
-#### MOST IMPORTANTLY - it must be a WINDOWS tablet. Android will NOT work. The version of Windows isn't important, 10 or 11 will be fine.
+#### MOST IMPORTANTLY - it must be a WINDOWS tablet. Android will NOT work. The version of Windows isn't important, 10 or 11 will be fine. A tablet that uses the ARM processors is also not suitable - Intel or AMD only I'm afraid.
 
 Make sure you get a charger, and you may need to go looking for a 12V charger as well of course (unless your machine has a 110/240V inverter?). If you find the right seller, you can even claim the VAT back.
 
