@@ -4,7 +4,7 @@
 
 Well, before you plug them in, you did do those board checks first, as mentioned [here](https://discourse.agopengps.com/t/all-in-one-pcb/10444/233) ?
 
-First, get the firmware and configuration files [here](https://github.com/farmerbriantee/AgOpenGPS_Boards/tree/master/Support/Ublox%20F9P%20Configurations), so go grab them (you can get them all in one zip file [here](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master).
+First, get the firmware and configuration files [here](../tree/master/Ublox%20F9P), so go grab them (you can get them all in one zip file [here](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master).
 
 Unzip them, the 4 text files are the configuration you upload to the F9Ps, and the .bin file is the firmware.
 
@@ -46,4 +46,4 @@ As above, save. And that's about that for Duals.
 
 ### Single Antenna
 
-Same process as above, update the firmware first but there's only one configuration file to send, and that's [1.32 SingleAntennaRover.txt](https://github.com/farmerbriantee/AgOpenGPS_Boards/blob/master/Support/Ublox%20F9P%20Configurations/1.32%20SingleAntennaRover.txt)
+Same process as above, update the firmware first but there's only one configuration file to send, and that's [1.32 SingleAntennaRover.txt](../tree/master/Ublox%20F9P/1.32%20SingleAntennaRover.txt)
