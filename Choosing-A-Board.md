@@ -2,7 +2,12 @@
 
 AgOpenGPS boards come in two flavours - Standard or Micro. Functionally, they are the same - they only differ in size. Whether you want single-GPS or dual, either board is fine; and you can simply add another GPS module at a later date if you so wish, no need for another board.
 
+You can build the board two ways. The part list / gerber is designed in a way that you can either have the Top side assembled by machines (the preferred way) or you can also hand solder things (This will be super useful if parts are missing or when  boards need fixing.)
+
+There are 2 options for connectors: AMPSEAL and DEUTSCH. The Ampseal23 has more connections and offer the possibility to have automatic hydraulic control wired up in the future via a relay board.
+
 ## HOW TO ORDER/BUILD A PCB
+
 
 We use the JCLPCB service to manufacture our PCBs, but you can use another supplier if you prefer.
 
@@ -10,7 +15,7 @@ We use the JCLPCB service to manufacture our PCBs, but you can use another suppl
 
 ![image (16)](https://user-images.githubusercontent.com/9885921/213873946-8be09685-7570-4467-a439-67afefc8f6ff.png)
 
-These files are located in AgOpenGPS/Support/TeensyModules/Board and pick either your Micro or Std design. Inside each folder we will find three files that we are going to use, the ZIP file is your Gerber file, so pick that first:
+These files are located in [AgOpenGPS/TeensyModules/Board](../../tree/master/TeensyModules/Board) and pick either your Micro or Std design. Inside each folder we will find three files that we are going to use, the ZIP file is your Gerber file, so pick that first:
 
 ![image (4) (1)](https://user-images.githubusercontent.com/9885921/213873956-fd1bafb5-8370-43af-9b8c-97c9a8e1e3d2.png)
 
@@ -44,3 +49,14 @@ First off, starting from the bottom - it's expected that they can't supply some 
 
 ### TODO: list of alternatives for missing components
 
+(Still needs more part)
+
+| Name                    | Designator                                                 | Footprint                       | Quantity | Supplier | Supplier Part | Alternatives      |
+|-------------------------|------------------------------------------------------------|---------------------------------|----------|----------|---------------|-------------------|
+| 1000uF                  | C24,C25                                                    | CAP-SMD_BD12.5-L13.0-W13.0-FD   | 2        | LCSC     | C401847       | C2904877          |
+| 1N4004_C727080          | D7                                                         | SMA_L4.4-W2.8-LS5.4-RD          | 1        | LCSC     | C727080       | C433394           |
+| FH-00133                | U10,U19,U9,U11,U18,U902,U904,U905,U906,U907,U908,U909,U910 | HDR-TH_4P-P2.54-V-F             | 13       | LCSC     | C2685089      | C2935975,C2897367 |
+| A2005HWV-2X3P           | CN2                                                        | HDR-TH_6P-P2.00-V-F-R2-C3-S2.00 | 1        | LCSC     | C225302       | C2935888,C2906071 |
+| 15*10.5*21              | U13                                                        | SINK-TH_L15.0-W10.5-H21.0       | 1        | LCSC     | C4649         | C116600           |
+| 24v IN                  | U23                                                        | CONN-TH_2P-P5.08_JL500-50802G01 | 1        | LCSC     | C387820       | C709041           |
+| Header-Female-2.54_1x20 | U8,U903                                                    | HDR-TH_20P-P2.54-V-F            | 2        | LCSC     | C50984        | C2905423          |
