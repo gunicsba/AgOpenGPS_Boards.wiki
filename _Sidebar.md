@@ -4,7 +4,7 @@
 
 #### AIO Boards
 
-##### V2.5
+##### V2.5 [01-Build-All-In-One-Board](01-Build-All-In-One-Board)
 
 ##### V4
 
