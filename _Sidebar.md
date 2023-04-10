@@ -1,23 +1,13 @@
 ## Table of contents
 
-### Boards
-
-#### AIO Boards
-
-##### V2.5 [01-Build-All-In-One-Board](01-Build-All-In-One-Board)
-
-##### V4
-
-#### Other Boards
- 
-### 🤔 Starters Guide - [What to buy](Whattobuy)
-
-### 💪 [Putting it all together](PuttingItAllTogether)
-
+#### Boards - AIO
+* [01-Build-All-In-One-Board](01-Build-All-In-One-Board)
 * [Assembling the board](assemblingtheboard)
   * [Components you can do without](components-you-can-do-without)
   * [Electrical testing and validation](electrical-testing-and-validation)
-* [Configuring the ZED-F9P](configuring-the-zed-f9p)
+
+### Boards - Configuration
+* [Configuring the ZED-F9P GPS](configuring-the-zed-f9p)
 * [Configuring the Teensy](configuring-the-teensy)
 * [Configuring your tablet](configuring-your-tablet)
   * Downloading the software
